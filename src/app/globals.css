@@ -410,14 +410,19 @@ body {
 }
 
 .taskbar-clock {
-  width: 70px;
-  flex: 0 0 70px;
-  display: grid;
-  place-items: center;
+  width: 76px;
+  flex: 0 0 76px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: auto;
   border-style: solid;
   border-color: #808080 #ffffff #ffffff #808080;
-  padding: 3px 5px;
+  padding: 0 5px;
   font-size: 12px;
+  line-height: 26px;
+  text-align: center;
+  white-space: nowrap;
 }
 
 .start-menu {
